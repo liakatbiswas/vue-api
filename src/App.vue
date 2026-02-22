@@ -1,30 +1,19 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
 </script>
 
 <template>
-  <div>
-    <a href="https://vite.dev" target="_blank">
-      <img src="/vite.svg" class="logo" alt="Vite logo" />
-    </a>
-    <a href="https://vuejs.org/" target="_blank">
-      <img src="./assets/vue.svg" class="logo vue" alt="Vue logo" />
-    </a>
-  </div>
-  <HelloWorld msg="Vite + Vue" />
-</template>
+  <div class="max-w-4xl mx-auto mt-10">
+    <nav class="space-x-4">
+      <RouterLink to="/"
+        class="py-2 px-4 bg-gray-600 text-white  rounded-md hover:bg-gray-400 hover:text-black font-semibold">Home
+      </RouterLink>
+      <RouterLink to="/about"
+        class="py-2 px-4 bg-gray-600 text-white  rounded-md hover:bg-gray-400 hover:text-black font-semibold">
+        About</RouterLink>
+    </nav>
 
-<style scoped>
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vue:hover {
-  filter: drop-shadow(0 0 2em #42b883aa);
-}
-</style>
+    <div class="mt-8">
+      <RouterView />
+    </div>
+  </div>
+</template>
