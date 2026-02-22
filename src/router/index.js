@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from "vue-router";
 import Home from '../pages/Home.vue'
 import About from '../pages/About.vue'
+import Post from "../pages/Post.vue";
 
 const routes = [
     {
@@ -12,7 +13,13 @@ const routes = [
         path: '/about',
         name: 'About',
         component: About
-    }
+    },
+    {
+        path: '/posts/:slug',
+        name: 'Post',
+        component: Post,
+        props: true
+    },
 ]
 
 const router = createRouter({
